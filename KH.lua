@@ -17317,7 +17317,12 @@ return tbl20
 end
 
 index2._Get = function(arg, arg2)
-return arg._config:Get(arg._pathByKey[arg2], true)
+local path = arg._pathByKey[arg2]
+if path == nil then
+warn("[Kicia] _Get: clave desconocida ->", tostring(arg2))
+return nil
+end
+return arg._config:Get(path, true)
 end
 
 index2._SideSpec = function(arg)
