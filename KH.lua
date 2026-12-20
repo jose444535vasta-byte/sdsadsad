@@ -17134,11 +17134,9 @@ return
 end
 arg._dismissing = true
 arg._trove:Add(tweenService:Create(arg._stroke, tweenInfo3, { Transparency = 1 })):Play()
-local v116
-v116:Add(tweenService:Create(arg._label, tweenInfo3, { TextTransparency = v86[63] })):Play()
+arg._trove:Add(tweenService:Create(arg._label, tweenInfo3, { TextTransparency = v86[63] })):Play()
 arg:_AnimateOut()
 end
-
 index2.Destroy = function(arg)
 if arg._destroyed then
 return
